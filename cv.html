@@ -7,8 +7,7 @@
 <meta name="description" content="Curriculum vitae of Kirsti K. Cole, Professor of English and Co-Director of the Campus Writing and Speaking Program at North Carolina State University.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reenie+Beenie&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link href="https://fonts.cdnfonts.com/css/neue-machina" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:wght@500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
@@ -16,8 +15,8 @@
   --ink: #41292B; --ink-mid: #5A4446; --ink-light: #6A5557;
   --red: #C22627; --deep-red: #891A17; --teal: #457877; --teal-dark: #35605F; --hair: #588D8E;
   --plum: #6C4880; --night-ink: #383140; --night-deep: #1E161B; --gold: #F1C476; --coral: #EA7965;
-  --display: 'Neue Machina', 'DM Sans', sans-serif;
-  --hand: 'Reenie Beenie', cursive;
+  --display: 'Cormorant Garamond', Georgia, serif;
+  --hand: 'Cormorant Garamond', Georgia, serif;
   --sans: 'DM Sans', system-ui, sans-serif;
   --mono: 'DM Mono', monospace;
   /* palette: Parchment */
@@ -142,12 +141,35 @@ footer a:focus-visible { outline-color: var(--gold); }
 /* type floor: 14px at the 16px root */
 .nav-links a, .head-meta, .btn, .updated, .rail a, .rail a span, h3, .when, .entry ul li::before, .flag, .areas li, .foot-right, .signoff { font-size: 0.875rem; }
 </style>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Kirsti Cole">
+<meta property="og:description" content="See also: writing, teaching, rhetoric, strong coffee.">
+<meta property="og:image" content="https://kirstikcole.com/share.png">
+<style id="kirsti-mark">
+/* Kirsti Cole mark: one serif for names and headings, one red 1 */
+.fn { font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: .5em; line-height: 0; vertical-align: .62em; margin-left: .04em; color: #C22627; letter-spacing: 0; }
+.nav-name { text-transform: none; letter-spacing: 0; font-size: 1.45rem; font-weight: 600; color: var(--ink); }
+.fn-note { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.4; color: var(--ink); }
+.fn-note a { color: inherit; text-decoration: underline; text-decoration-color: #588D8E; text-decoration-thickness: 1px; text-underline-offset: .18em; border: none; }
+.fn-note a:hover { text-decoration-color: #C22627; }
+.fn-note .fn { font-size: .7em; vertical-align: .45em; margin-right: .2em; }
+header.cv-head::before { display: none; }
+h1 { text-transform: none; font-weight: 600; letter-spacing: -.01em; line-height: 1; } h1 span.fn { color: #C22627; }
+.head-meta { border-left: none; padding-left: 0; }
+.sec-head { border-bottom: none; padding-bottom: 0; margin-bottom: 1rem; }
+h2 { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: clamp(1.9rem, 3vw, 2.5rem); }
+h3 { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 1.3rem; border-bottom: none; padding-bottom: 0; } h3::before { display: none; }
+.btn { font-family: var(--sans); font-weight: 500; font-size: .95rem; letter-spacing: 0; text-transform: none; }
+.foot-name { text-transform: none; letter-spacing: 0; font-size: 1.4rem; font-weight: 600; color: #FCF7E9; } .foot-name .fn { color: #EA7965; }
+main > .wrap > .fn-note { font-size: 1.25rem; margin-top: 3rem; }
+</style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
 
 <nav class="top" aria-label="CV sections">
-  <a href="index.html" class="nav-name">Kirsti K. Cole</a>
+  <a href="index.html" class="nav-name">Kirsti Cole<span class="fn" aria-hidden="true">1</span></a>
   <ul class="nav-links">
     <li><a href="#appointments">Appointments</a></li>
     <li><a href="#publications">Publications</a></li>
@@ -161,7 +183,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 <header class="cv-head">
   <div class="wrap">
     <div class="eyebrow">Curriculum Vitae</div>
-    <h1>Kirsti K. <span>Cole</span></h1>
+    <h1>Kirsti Cole<span class="fn" aria-hidden="true">1</span></h1>
     <div class="head-meta">
       Professor of English &middot; Co-Director, Campus Writing &amp; Speaking Program<br>
       North Carolina State University &middot; Raleigh, NC<br>
@@ -178,22 +200,22 @@ footer a:focus-visible { outline-color: var(--gold); }
 <div class="layout">
 <aside class="rail" aria-label="CV sections">
   <ol>
-    <li><a href="#appointments"><span>01</span>Appointments</a></li>
-    <li><a href="#education"><span>02</span>Education</a></li>
-    <li><a href="#areas"><span>03</span>Research</a></li>
-    <li><a href="#publications"><span>04</span>Publications</a></li>
-    <li><a href="#presentations"><span>05</span>Presentations</a></li>
-    <li><a href="#grants"><span>06</span>Grants</a></li>
-    <li><a href="#service"><span>07</span>Service</a></li>
-    <li><a href="#mentoring"><span>08</span>Mentoring</a></li>
-    <li><a href="#awards"><span>09</span>Awards</a></li>
+    <li><a href="#appointments">Appointments</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#areas">Research</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#presentations">Presentations</a></li>
+    <li><a href="#grants">Grants</a></li>
+    <li><a href="#service">Service</a></li>
+    <li><a href="#mentoring">Mentoring</a></li>
+    <li><a href="#awards">Awards</a></li>
   </ol>
 </aside>
 <main id="main">
 <div class="wrap">
 
 <section class="cv" id="appointments" aria-labelledby="h-appointments">
-  <div class="sec-head"><div class="sec-num">01</div><h2 id="h-appointments">Academic Appointments</h2></div>
+  <div class="sec-head"><h2 id="h-appointments">Academic Appointments</h2></div>
   <ul class="entries">
     <li><div class="when">2023&ndash;present</div><div class="entry"><div class="entry-title">Professor of English; Co-Director, Campus Writing &amp; Speaking Program</div><div class="entry-sub">North Carolina State University &middot; Raleigh, NC</div>
       <ul>
@@ -210,7 +232,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="education" aria-labelledby="h-education">
-  <div class="sec-head"><div class="sec-num">02</div><h2 id="h-education">Education</h2></div>
+  <div class="sec-head"><h2 id="h-education">Education</h2></div>
   <ul class="entries">
     <li><div class="when">2021</div><div class="entry"><div class="entry-title">Graduate Certificate, Medical Writing and Editing</div><div class="entry-sub">University of Chicago</div></div></li>
     <li><div class="when">2008</div><div class="entry"><div class="entry-title">Ph.D. in English (Rhetoric, Composition, and Literature)</div><div class="entry-sub">Arizona State University</div></div></li>
@@ -220,7 +242,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="areas" aria-labelledby="h-areas">
-  <div class="sec-head"><div class="sec-num">03</div><h2 id="h-areas">Research Areas</h2></div>
+  <div class="sec-head"><h2 id="h-areas">Research Areas</h2></div>
   <ul class="areas">
     <li>Institutional Literacy &amp; Writing Program Studies</li>
     <li>Feminist &amp; Critical Rhetorical Theory</li>
@@ -233,7 +255,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="publications" aria-labelledby="h-publications">
-  <div class="sec-head"><div class="sec-num">04</div><h2 id="h-publications">Publications</h2></div>
+  <div class="sec-head"><h2 id="h-publications">Publications</h2></div>
 
   <h3>Books</h3>
   <ul class="entries">
@@ -288,7 +310,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="presentations" aria-labelledby="h-presentations">
-  <div class="sec-head"><div class="sec-num">05</div><h2 id="h-presentations">Presentations</h2></div>
+  <div class="sec-head"><h2 id="h-presentations">Presentations</h2></div>
 
   <h3>Invited Keynotes and Workshops</h3>
   <ul class="entries">
@@ -318,7 +340,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="grants" aria-labelledby="h-grants">
-  <div class="sec-head"><div class="sec-num">06</div><h2 id="h-grants">Grants and Funding</h2></div>
+  <div class="sec-head"><h2 id="h-grants">Grants and Funding</h2></div>
 
   <h3>Awarded</h3>
   <ul class="entries">
@@ -345,7 +367,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="service" aria-labelledby="h-service">
-  <div class="sec-head"><div class="sec-num">07</div><h2 id="h-service">Service</h2></div>
+  <div class="sec-head"><h2 id="h-service">Service</h2></div>
 
   <h3>Service to the Profession</h3>
   <ul class="entries">
@@ -378,7 +400,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="mentoring" aria-labelledby="h-mentoring">
-  <div class="sec-head"><div class="sec-num">08</div><h2 id="h-mentoring">Graduate Mentoring</h2></div>
+  <div class="sec-head"><h2 id="h-mentoring">Graduate Mentoring</h2></div>
   <ul class="entries">
     <li><div class="when">Current</div><div class="entry">Dissertation Director for two doctoral candidates, NC State University</div></li>
     <li><div class="when">Fall 2026</div><div class="entry">Directed independent study, ENG 636, cultural rhetorics reading group (three MA students)</div></li>
@@ -387,13 +409,14 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="awards" aria-labelledby="h-awards">
-  <div class="sec-head"><div class="sec-num">09</div><h2 id="h-awards">Awards and Honors</h2></div>
+  <div class="sec-head"><h2 id="h-awards">Awards and Honors</h2></div>
   <ul class="entries">
     <li><div class="when">2024</div><div class="entry">AWAC Exemplary Enduring WAC Program, Campus Writing &amp; Speaking Program, NC State University</div></li>
     <li><div class="when">2018</div><div class="entry">Nominee, Winifred Bryan Horner Outstanding Book Award, Coalition of Feminist Scholars in the History of Rhetoric and Composition</div></li>
     <li><div class="when">2013&ndash;2015</div><div class="entry">Arts and Humanities Research Grant Recipient, Minnesota State University</div></li>
   </ul>
   <p class="plain" style="margin-top:2rem">References available upon request.</p>
+  <p class="fn-note"><span class="fn" aria-hidden="true">1</span>See also: <a href="index.html#research">writing</a>, <a href="index.html#teaching">teaching</a>, <a href="index.html#consulting">rhetoric</a>, <a href="https://calendar.app.google/jJxfNenMUunjbBXy8" target="_blank" rel="noopener">strong coffee<span class="sr-only"> (book an appointment, opens in a new tab)</span></a>.</p>
 </section>
 
 </div>
@@ -401,7 +424,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 </div>
 
 <footer>
-  <div class="foot-name">Kirsti K. Cole, PhD</div>
+  <div class="foot-name">Kirsti Cole<span class="fn" aria-hidden="true">1</span></div>
   <div class="foot-right">NC State University &middot; Raleigh, NC &middot; <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a></div>
 </footer>
 <script>

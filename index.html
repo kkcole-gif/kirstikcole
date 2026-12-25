@@ -6,8 +6,7 @@
 <title>Kirsti K. Cole, PhD — Rhetoric, Pedagogy, and Institutional Change</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reenie+Beenie&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link href="https://fonts.cdnfonts.com/css/neue-machina" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:wght@500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
@@ -25,8 +24,8 @@
   --ink-mid: #3a4a48;
   --ink-light: #7a8f8c;
   --rule: #d4e8e2;
-  --display: 'Neue Machina', 'DM Sans', sans-serif;
-  --hand: 'Reenie Beenie', cursive;
+  --display: 'Cormorant Garamond', Georgia, serif;
+  --hand: 'Cormorant Garamond', Georgia, serif;
   --sans: 'DM Sans', system-ui, sans-serif;
   --mono: 'DM Mono', monospace;
 }
@@ -376,12 +375,45 @@ h1.hero-name, h2.section-title { margin: 0; }
 /* type floor: 14px at the 16px root (WCAG 2.1 AA pass, REG 04.25.05) */
 .nav-links a, .hero-meta, .tag, .stat-label, .sidebar-label, .rc-num, .rc-recent-label, .bt-year, .bt-pub, .article-yr, .forthcoming, .teaching-link, .cc-code, .pt-tag, .ct-label, .footer-right, .mobile-menu a, .back-to-top { font-size: 0.875rem; }
 </style>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Kirsti Cole">
+<meta property="og:description" content="See also: writing, teaching, rhetoric, strong coffee.">
+<meta property="og:image" content="https://kirstikcole.com/share.png">
+<style id="kirsti-mark">
+/* Kirsti Cole mark: one serif for names and headings, one red 1 */
+.fn { font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: .5em; line-height: 0; vertical-align: .62em; margin-left: .04em; color: #C22627; letter-spacing: 0; }
+.nav-name { text-transform: none; letter-spacing: 0; font-size: 1.45rem; font-weight: 600; color: var(--ink); }
+.fn-note { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.4; color: var(--ink); }
+.fn-note a { color: inherit; text-decoration: underline; text-decoration-color: #588D8E; text-decoration-thickness: 1px; text-underline-offset: .18em; border: none; }
+.fn-note a:hover { text-decoration-color: #C22627; }
+.fn-note .fn { font-size: .7em; vertical-align: .45em; margin-right: .2em; }
+.hero::before { display: none; }
+.hero-name { text-transform: none; font-weight: 600; letter-spacing: -.01em; line-height: 1; font-size: clamp(3.4rem, 7vw, 6rem); white-space: nowrap; }
+.hero-name span { color: #C22627; }
+.hero-left .fn-note { font-size: 1.55rem; margin-top: 1rem; }
+.hero-meta { border-left: none; padding-left: 0; }
+.hero-photo-wrap::before { display: none; }
+.section-title, .rc-title, .about-lead, .pt-name, .cc-name, .svc-name { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.stat-num, .hl-num { font-variant-numeric: lining-nums; }
+.section-title { font-size: clamp(2.4rem, 4vw, 3.4rem); }
+.section-header { border-bottom: none; padding-bottom: 0; margin-bottom: 1.75rem; }
+.rc-title { font-size: 1.45rem; } .about-lead { font-size: 1.7rem; line-height: 1.25; border-bottom: none; padding-bottom: 0; }
+.cc-name { font-size: 1.25rem; } .svc-name { font-size: 1.2rem; } .pt-name { font-size: 1.8rem; }
+.section-intro, .about-pull, .contact-tagline { font-weight: 500; }
+.pubs-divider { font-size: 1.35rem; text-transform: none; letter-spacing: 0; font-weight: 600; border-bottom: none; }
+.pubs-divider::before { display: none; }
+.btn-teal, .btn-outline { font-family: var(--sans); font-weight: 500; font-size: .95rem; letter-spacing: 0; text-transform: none; }
+.footer-name { text-transform: none; letter-spacing: 0; font-size: 1.4rem; font-weight: 600; color: var(--cream); }
+.footer-name .fn { color: var(--coral); }
+@media (max-width: 900px) { .hero-name { font-size: clamp(2.9rem, 14vw, 5rem); } }
+</style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
 <!-- NAV -->
 <nav aria-label="Primary">
-  <a href="#home" class="nav-name">Kirsti K. Cole</a>
+  <a href="#home" class="nav-name">Kirsti Cole<span class="fn" aria-hidden="true">1</span></a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#research">Research</a></li>
@@ -408,9 +440,8 @@ h1.hero-name, h2.section-title { margin: 0; }
 <main id="main">
 <section class="hero" id="home" aria-labelledby="h-home">
   <div class="hero-left">
-    <div class="hero-eyebrow">Professor of English &amp; Co-Director, CWSP · NC State University</div>
-    <h1 class="hero-name" id="h-home">KIRSTI K.<br><span>COLE</span></h1>
-    <div class="hero-tagline">Reading Institutions, Teaching Writing</div>
+    <h1 class="hero-name" id="h-home">Kirsti Cole<span class="fn" aria-hidden="true">1</span></h1>
+    <p class="fn-note"><span class="fn" aria-hidden="true">1</span>See also: <a href="#research">writing</a>, <a href="#teaching">teaching</a>, <a href="#consulting">rhetoric</a>, <a href="https://calendar.app.google/jJxfNenMUunjbBXy8" target="_blank" rel="noopener">strong coffee<span class="sr-only"> (book an appointment, opens in a new tab)</span></a>.</p>
     <div class="hero-meta">
       <strong>Co-Director</strong>, Campus Writing and Speaking Program<br>
       <strong>Professor</strong>, Department of English<br>
@@ -456,7 +487,6 @@ h1.hero-name, h2.section-title { margin: 0; }
 <section class="about-section" id="about" aria-labelledby="h-about">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">01</div>
       <h2 class="section-title" id="h-about">About</h2>
     </div>
     <div class="about-grid">
@@ -523,7 +553,6 @@ h1.hero-name, h2.section-title { margin: 0; }
 <section class="research-section" id="research" aria-labelledby="h-research">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">02</div>
       <h2 class="section-title" id="h-research">Research</h2>
     </div>
     <p class="section-intro">Composing Change: Institutional Ethnography, Feminist Inquiry, and Digital Futures</p>
@@ -685,7 +714,6 @@ h1.hero-name, h2.section-title { margin: 0; }
 <section class="teaching-section" id="teaching" aria-labelledby="h-teaching">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">03</div>
       <h2 class="section-title" id="h-teaching">Teaching</h2>
     </div>
     <p class="section-intro">Pedagogy Grounded in Practice, Equity, and Rhetorical Agility</p>
@@ -724,7 +752,6 @@ h1.hero-name, h2.section-title { margin: 0; }
 <section class="consulting-section" id="consulting" aria-labelledby="h-consulting">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">04</div>
       <h2 class="section-title" id="h-consulting">Consulting</h2>
     </div>
     <p class="consulting-intro">I partner with faculty, departments, writing programs, and institutional leaders to co-develop responsive, research-driven communication strategies that foster equity, effectiveness, and sustainability. Through hands-on workshops, institutional partnerships, and project-based consulting, I help individuals and organizations design initiatives that are rhetorically sound, evidence-based, and truly transformative.</p>
@@ -782,7 +809,6 @@ h1.hero-name, h2.section-title { margin: 0; }
 <section class="contact-section" id="contact" aria-labelledby="h-contact">
   <div class="container">
     <div class="section-header">
-      <div class="section-num">05</div>
       <h2 class="section-title" id="h-contact">Contact</h2>
     </div>
     <div class="contact-tagline">Let's work together.</div>
@@ -797,7 +823,7 @@ h1.hero-name, h2.section-title { margin: 0; }
 </main>
 
 <footer>
-  <div class="footer-name">Kirsti K. Cole, PhD</div>
+  <div class="footer-name">Kirsti Cole<span class="fn" aria-hidden="true">1</span></div>
   <div class="footer-right">NC State University · Raleigh, NC · <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a></div>
 </footer>
 <!-- BACK TO TOP -->
