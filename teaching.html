@@ -7,8 +7,7 @@
 <meta name="description" content="Teaching philosophy of Kirsti K. Cole, Professor of English and Co-Director of the Campus Writing and Speaking Program at North Carolina State University.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reenie+Beenie&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link href="https://fonts.cdnfonts.com/css/neue-machina" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:wght@500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
@@ -16,8 +15,8 @@
   --ink: #41292B; --ink-mid: #5A4446; --ink-light: #6A5557;
   --red: #C22627; --deep-red: #891A17; --teal: #457877; --teal-dark: #35605F; --hair: #588D8E;
   --plum: #6C4880; --night-ink: #383140; --night-deep: #1E161B; --gold: #F1C476; --coral: #EA7965;
-  --display: 'Neue Machina', 'DM Sans', sans-serif;
-  --hand: 'Reenie Beenie', cursive;
+  --display: 'Cormorant Garamond', Georgia, serif;
+  --hand: 'Cormorant Garamond', Georgia, serif;
   --sans: 'DM Sans', system-ui, sans-serif;
   --mono: 'DM Mono', monospace;
   /* palette: Dusk, inherited from the Teaching section of the home page */
@@ -167,12 +166,39 @@ footer a:focus-visible { outline-color: var(--gold); }
 /* type floor: 14px at the 16px root */
 .nav-links a, .head-meta, .btn, .updated, .rail a, .rail a span, h3, .when, .entry ul li::before, .flag, .areas li, .foot-right, .signoff { font-size: 0.875rem; }
 </style>
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<meta property="og:title" content="Kirsti Cole">
+<meta property="og:description" content="See also: writing, teaching, rhetoric, strong coffee.">
+<meta property="og:image" content="https://kirstikcole.com/share.png">
+<style id="kirsti-mark">
+/* Kirsti Cole mark: one serif for names and headings, one red 1 */
+.fn { font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: .5em; line-height: 0; vertical-align: .62em; margin-left: .04em; color: #C22627; letter-spacing: 0; }
+.nav-name { text-transform: none; letter-spacing: 0; font-size: 1.45rem; font-weight: 600; color: var(--ink); }
+.fn-note { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; line-height: 1.4; color: var(--ink); }
+.fn-note a { color: inherit; text-decoration: underline; text-decoration-color: #588D8E; text-decoration-thickness: 1px; text-underline-offset: .18em; border: none; }
+.fn-note a:hover { text-decoration-color: #C22627; }
+.fn-note .fn { font-size: .7em; vertical-align: .45em; margin-right: .2em; }
+header.cv-head::before { display: none; }
+h1 { text-transform: none; font-weight: 600; letter-spacing: -.01em; line-height: 1; } h1 span.fn { color: #C22627; }
+.head-meta { border-left: none; padding-left: 0; }
+.sec-head { border-bottom: none; padding-bottom: 0; margin-bottom: 1rem; }
+h2 { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: clamp(1.9rem, 3vw, 2.5rem); }
+h3 { text-transform: none; letter-spacing: 0; font-weight: 600; font-size: 1.3rem; border-bottom: none; padding-bottom: 0; } h3::before { display: none; }
+.btn { font-family: var(--sans); font-weight: 500; font-size: .95rem; letter-spacing: 0; text-transform: none; }
+.foot-name { text-transform: none; letter-spacing: 0; font-size: 1.4rem; font-weight: 600; color: #FCF7E9; } .foot-name .fn { color: #EA7965; }
+main > .wrap > p.fn-note { font-size: 1.25rem; font-weight: 500; line-height: 1.4; color: var(--ink); margin-top: 2rem; }
+/* dark header band: coral 1 and plain epigraph, red 1 again on white paper */
+.cv-head h1 span.fn { color: #EA7965; }
+.epigraph { font-weight: 500; font-size: 1.6rem; line-height: 1.35; border-left: none; padding-left: 0; }
+@media print { .cv-head h1 span.fn { color: #C22627; } .epigraph { font-size: 1.3rem; } }
+</style>
 </head>
 <body>
 <a href="#main" class="skip">Skip to content</a>
 
 <nav class="top" aria-label="Page sections">
-  <a href="index.html" class="nav-name">Kirsti K. Cole</a>
+  <a href="index.html" class="nav-name">Kirsti Cole<span class="fn" aria-hidden="true">1</span></a>
   <ul class="nav-links">
     <li><a href="#believe">Learning</a></li>
     <li><a href="#commitments">Commitments</a></li>
@@ -186,7 +212,7 @@ footer a:focus-visible { outline-color: var(--gold); }
 <header class="cv-head">
   <div class="wrap">
     <div class="eyebrow">Teaching Philosophy</div>
-    <h1>Kirsti K. <span>Cole</span></h1>
+    <h1>Kirsti Cole<span class="fn" aria-hidden="true">1</span></h1>
     <div class="head-meta">
       Professor of English &middot; Co-Director, Campus Writing &amp; Speaking Program<br>
       North Carolina State University &middot; Raleigh, NC
@@ -203,22 +229,22 @@ footer a:focus-visible { outline-color: var(--gold); }
 <div class="layout">
 <aside class="rail" aria-label="Page sections">
   <ol>
-    <li><a href="#believe"><span>01</span>Learning</a></li>
-    <li><a href="#commitments"><span>02</span>Commitments</a></li>
-    <li><a href="#design"><span>03</span>Course Design</a></li>
-    <li><a href="#learn"><span>04</span>Still Learning</a></li>
+    <li><a href="#believe">Learning</a></li>
+    <li><a href="#commitments">Commitments</a></li>
+    <li><a href="#design">Course Design</a></li>
+    <li><a href="#learn">Still Learning</a></li>
   </ol>
 </aside>
 <main id="main">
 <div class="wrap essay">
 
 <section class="cv" id="believe" aria-labelledby="h-believe">
-  <div class="sec-head"><div class="sec-num">01</div><h2 id="h-believe">What I Believe About Learning</h2></div>
+  <div class="sec-head"><h2 id="h-believe">What I Believe About Learning</h2></div>
   <p>I came to teaching through the conviction that education is, at its best, a practice of liberation &mdash; one shaped by feminist, antiracist, and critical pedagogical traditions that have only deepened over twenty years in the classroom. bell hooks&rsquo; vision of education as the practice of freedom remains foundational for me, but so does a harder-won understanding: that learning is never a destination, and never politically neutral. I define learning as knowledge building that happens in relationships, between writers and texts, between students and communities, between ideas and the social conditions that make some ideas visible and others invisible. When students write, they are not producing artifacts for evaluation; they are enacting rhetorical choices that position them in the world. My job is to help them see that. Students are co-creators of knowledge, not passive consumers, and my classroom is designed around that premise: what students bring is as generative as what I bring, and the most powerful learning happens when we build something neither of us could have built alone. My institutional ethnography of the outcome statements filed by NC State&rsquo;s 336 programs, which showed how unevenly the university documents the communication it teaches, sharpened this commitment further: teaching with integrity requires alignment between stated values and the structures we build.</p>
 </section>
 
 <section class="cv" id="commitments" aria-labelledby="h-commitments">
-  <div class="sec-head"><div class="sec-num">02</div><h2 id="h-commitments">Pedagogical Commitments</h2></div>
+  <div class="sec-head"><h2 id="h-commitments">Pedagogical Commitments</h2></div>
 
   <h3>Writing as Social and Rhetorical Practice</h3>
   <p>Across all my courses, I teach writing as a social process constituted by audience, genre, context, and power. Rhetorical choices are never merely stylistic; they are epistemological, and they construct credibility, manage risk, and distribute authority. Generative AI makes this teaching more urgent, because a text now arrives without showing whose choices produced it. We examine together what it means to claim authorship in a moment when the claim is contested.</p>
@@ -235,23 +261,25 @@ footer a:focus-visible { outline-color: var(--gold); }
 </section>
 
 <section class="cv" id="design" aria-labelledby="h-design">
-  <div class="sec-head"><div class="sec-num">03</div><h2 id="h-design">Course Design, Assessment, and Scholarly Integration</h2></div>
+  <div class="sec-head"><h2 id="h-design">Course Design, Assessment, and Scholarly Integration</h2></div>
   <p>My courses are built on the premise that students should understand why they are being asked to do what they are. I share the reasoning behind my pedagogical choices, invite students into conversations about criteria, and treat the syllabus as a living document. In practice: collaborative rubric development, metacognitive reflection, workshop-based peer review, and iterative drafting that treats revision as thinking rather than correction. In my online courses, for fifteen-plus years, I build asynchronous structures that maintain the communal, dialogic quality I value: students write to each other, co-construct frameworks, and engage in genuine intellectual exchange rather than content delivery. I integrate multimodal composition throughout because communication is irreducibly multimodal; students compose across genres and media, examining each modal choice rhetorically. Portfolio assessment organizes my undergraduate courses because writing develops recursively, and early work does not predict later capacity. I conference individually with students twice per semester, approaching those conversations as collaborative evaluation: we look together at the portfolio and make decisions jointly. For graduate students, end-of-semester reflections connect their learning to their emerging professional identities, rather than course evaluations, and position them within ongoing field conversations.</p>
   <p>My research and teaching are the same project at different scales. My collaborative work on feminist rhetorics, including research on GLP-1 medication discourse and the politics of the &ldquo;deserving body,&rdquo; co-authored with Val Renegar, and a co-edited special issue of <em>Composition Studies</em> on writing program policy with Holly Hassel, informs the frameworks and questions I bring to students. My institutional ethnography methodology, which I have presented as a transferable WAC framework at venues including Write@UGA 2026, is one I explicitly teach to graduate students: reading your institutional context as carefully as you read your primary texts is not a supplementary skill. It is how teacher-scholars survive and advocate for good work.</p>
 </section>
 
 <section class="cv" id="learn" aria-labelledby="h-learn">
-  <div class="sec-head"><div class="sec-num">04</div><h2 id="h-learn">What I Continue to Learn</h2></div>
+  <div class="sec-head"><h2 id="h-learn">What I Continue to Learn</h2></div>
   <p>The conditions of learning matter as much as the content: students need to feel seen, to have their prior knowledge honored, and to understand how their work connects to something beyond a grade. I have learned to build spaciousness into my courses &mdash; explicit invitations to struggle productively, transparent acknowledgment of institutional pressures, structural support for diverse cognitive profiles. My own neurodivergent profile is ongoing pedagogical knowledge: it keeps teaching me about the relationship between environment and capacity, and about what it means to design for freedom rather than compliance. The moment we are in, marked by AI&rsquo;s disruption of writing, contestation over whose knowledge belongs in the university, and deepening uncertainty about the purpose of higher education, demands continued learning. I try to approach it the way I ask my students to approach difficult texts: with curiosity, with rigor, and with the conviction that the discomfort of not-yet-knowing is where the most important work happens.</p>
   <p class="signoff">Kirsti Cole &middot; <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a> &middot; NC State University</p>
 </section>
+
+  <p class="fn-note"><span class="fn" aria-hidden="true">1</span>See also: <a href="index.html#research">writing</a>, <a href="index.html#teaching">teaching</a>, <a href="index.html#consulting">rhetoric</a>, <a href="https://calendar.app.google/jJxfNenMUunjbBXy8" target="_blank" rel="noopener">strong coffee<span class="sr-only"> (book an appointment, opens in a new tab)</span></a>.</p>
 
 </div>
 </main>
 </div>
 
 <footer>
-  <div class="foot-name">Kirsti K. Cole, PhD</div>
+  <div class="foot-name">Kirsti Cole<span class="fn" aria-hidden="true">1</span></div>
   <div class="foot-right">NC State University &middot; Raleigh, NC &middot; <a href="mailto:kkcole2@ncsu.edu">kkcole2@ncsu.edu</a></div>
 </footer>
 <script>
